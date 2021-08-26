@@ -14,6 +14,7 @@ commands
 ## branches
 create a branch  
 `git branch your-branch-name`
+
 checkout that branch   
 `git checkout your-branch-name`  
 
@@ -30,4 +31,9 @@ add the file
 commit your changes to the branch  
 `git commit`
 
+
+## references
+
+[Setup SSH Keys](https://gist.github.com/developius/c81f021eb5c5916013dc)
+[Adafruit intro on using version control git/github](https://learn.adafruit.com/an-introduction-to-collaborating-with-version-control)
 
