@@ -1,7 +1,9 @@
-Initial setup on Ubuntu
-+ install git
-sudo apt-get install git
-+ create and setup an SSH key
+## Initial setup on Ubuntu
+install git
+> `sudo apt-get install git`
+
+create and setup an SSH key
+> _to-do_
 
 Make a clone of an existing repo via ssh  
     `git clone git@github.com:username/your-repository.git`
@@ -9,11 +11,12 @@ Make a clone of an existing repo via ssh
 commands
 > git status
 
+## branches
 create a branch
 > git branch your-branch-name
 > git checkout your-branch-name  
 
-linking local branch to remote branch?
+linking local branch to the remote branch ?
 >git push --set-upstream origin your-branch-name
 
 ## create a new file & add the file to git & commit changes --> have the file on github
