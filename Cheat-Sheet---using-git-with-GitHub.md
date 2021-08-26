@@ -8,7 +8,7 @@ create and setup an SSH key
 Make a clone of an existing repo via ssh  
 `git clone git@github.com:username/your-repository.git`
 
-commands
+## commands
 `git status`
 
 ## branches
