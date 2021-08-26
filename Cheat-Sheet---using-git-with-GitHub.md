@@ -34,6 +34,6 @@ commit your changes to the branch
 
 ## references
 
-[Setup SSH Keys](https://gist.github.com/developius/c81f021eb5c5916013dc)
+[Setup SSH Keys](https://gist.github.com/developius/c81f021eb5c5916013dc)  
 [Adafruit intro on using version control git/github](https://learn.adafruit.com/an-introduction-to-collaborating-with-version-control)
 
